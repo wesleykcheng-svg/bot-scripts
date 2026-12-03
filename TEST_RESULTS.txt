@@ -1,0 +1,79 @@
+== bet-ledger
+test_lint_finds_duplicate (test_bet_ledger.LedgerTest.test_lint_finds_duplicate) ... ok
+test_open_bets (test_bet_ledger.LedgerTest.test_open_bets) ... ok
+test_open_none_exits_10 (test_bet_ledger.LedgerTest.test_open_none_exits_10) ... ok
+test_pnl_math (test_bet_ledger.LedgerTest.test_pnl_math) ... ok
+test_weekly_combined (test_bet_ledger.LedgerTest.test_weekly_combined) ... ok
+test_weekly_fx (test_bet_ledger.LedgerTest.test_weekly_fx) ... ok
+test_weekly_limit_hit (test_bet_ledger.LedgerTest.test_weekly_limit_hit) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.006s
+
+OK
+== change-gate
+test_dry_run_does_not_save (test_change_gate.GateTest.test_dry_run_does_not_save) ... ok
+test_first_then_unchanged_then_changed (test_change_gate.GateTest.test_first_then_unchanged_then_changed) ... ok
+test_ignore_regex (test_change_gate.GateTest.test_ignore_regex) ... ok
+test_new_lines_mode (test_change_gate.GateTest.test_new_lines_mode) ... ok
+test_slots_are_independent (test_change_gate.GateTest.test_slots_are_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.010s
+
+OK
+== clip-build
+test_captions_cli (test_clip_build.ClipTest.test_captions_cli) ... ok
+test_regression_matches_hand_built_foltyn_batch (test_clip_build.ClipTest.test_regression_matches_hand_built_foltyn_batch)
+The generic script must reproduce Clip Editor's Dec 1 Foltyn captions byte for byte. ... ok
+test_render_missing_source (test_clip_build.ClipTest.test_render_missing_source) ... ok
+test_render_synthetic_clip (test_clip_build.ClipTest.test_render_synthetic_clip) ... ok
+test_words_and_fixes (test_clip_build.ClipTest.test_words_and_fixes) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.747s
+
+OK
+wrote /tmp/tmpakgb0uvp/clips/clip1.ass
+== email-triage
+test_approved_list (test_email_triage.TriageTest.test_approved_list) ... ok
+test_buckets (test_email_triage.TriageTest.test_buckets) ... ok
+test_cli_batches_and_exit (test_email_triage.TriageTest.test_cli_batches_and_exit) ... ok
+test_cursor_parsing_ignores_prose (test_email_triage.TriageTest.test_cursor_parsing_ignores_prose) ... ok
+test_graph_style_from (test_email_triage.TriageTest.test_graph_style_from) ... ok
+test_protected_always_wins (test_email_triage.TriageTest.test_protected_always_wins) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+== odds-fetch
+test_best_price_is_highest_payout (test_odds_fetch.OddsTest.test_best_price_is_highest_payout) ... ok
+test_credit_cap_skips (test_odds_fetch.OddsTest.test_credit_cap_skips) ... ok
+test_fetch_writes_cache_and_hides_key (test_odds_fetch.OddsTest.test_fetch_writes_cache_and_hides_key) ... ok
+test_fresh_cache_costs_nothing (test_odds_fetch.OddsTest.test_fresh_cache_costs_nothing) ... ok
+test_math (test_odds_fetch.OddsTest.test_math) ... ok
+test_no_key (test_odds_fetch.OddsTest.test_no_key) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+OK
+== rotation
+test_same_fire_dates (test_rotation.MatchesPersonalAssistant.test_same_fire_dates) ... ok
+test_cron_fits_limit_and_covers_every_fire_date (test_rotation.RotationTest.test_cron_fits_limit_and_covers_every_fire_date) ... ok
+test_cron_line_format (test_rotation.RotationTest.test_cron_line_format) ... ok
+test_fitness_coach_dates (test_rotation.RotationTest.test_fitness_coach_dates) ... ok
+test_gate_exit_codes (test_rotation.RotationTest.test_gate_exit_codes) ... error: bad day spec: 'bogus' (use 0-7 or off, day, night, work, first-off, last-off, first-on, last-on)
+ok
+test_known_days (test_rotation.RotationTest.test_known_days) ... ok
+test_matches_personal_assistants_hand_made_crons (test_rotation.RotationTest.test_matches_personal_assistants_hand_made_crons) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+2026-12-06 Sun rotation_day=6 kind=night
+2026-12-04 Fri rotation_day=4 kind=day
+2026-12-04 Fri rotation_day=4 kind=day
+ALL TESTS PASSED

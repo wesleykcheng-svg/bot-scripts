@@ -1,0 +1,60 @@
+{
+ "credit": "footage: Foltyn @klfoltyn",
+ "fonts_dir": "fonts",
+ "hook_size": 128,
+ "hook_margin_v": 210,
+ "credit_size": 36,
+ "fixes": {
+  "[&nbsp;__&nbsp;]": "****",
+  "[screaming]": null,
+  "[laughter]": null,
+  "&gt;&gt;": null,
+  "Why'": null,
+  "Fulton.": "Foltyn.",
+  "Fulton": "Foltyn",
+  "Fulton,": "Foltyn,",
+  "STARTER?": "STAR?",
+  "'s": "'s"
+ },
+ "phrase_fixes": {
+  "YOU WHY ARE YOU": "WHY ARE YOU",
+  "WHAT? YOU WHY ARE": "WHAT? WHY ARE"
+ },
+ "clips": {
+  "1": {
+   "vtt": "src/Jzsi737ys0M.en.vtt",
+   "base": 802,
+   "a": 4.0,
+   "b": 61.5,
+   "hook": "THEY'RE SHOOTING\\NMISSILES AT ME"
+  },
+  "2": {
+   "vtt": "src/Jzsi737ys0M.en.vtt",
+   "base": 431,
+   "a": 1.7,
+   "b": 37.0,
+   "hook": "STEALING A JET\\NIS JUST FUN"
+  },
+  "3": {
+   "vtt": "src/YeNnYuTw3v8.en.vtt",
+   "base": 424,
+   "a": 4.0,
+   "b": 48.65,
+   "hook": "THE COP JUST RAN\\NTHE RED LIGHT"
+  },
+  "4": {
+   "vtt": "src/YeNnYuTw3v8.en.vtt",
+   "base": 221,
+   "a": 4.0,
+   "b": 49.5,
+   "hook": "I GOT ARRESTED\\NFOR A CAR ACCIDENT"
+  },
+  "5": {
+   "vtt": "src/AXjk2qZ8_7Y.en.vtt",
+   "base": 1033,
+   "a": 4.0,
+   "b": 57.8,
+   "hook": "I'VE ONLY ROBBED\\N27 GAS STATIONS"
+  }
+ }
+}
