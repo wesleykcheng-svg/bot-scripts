@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+REAL_RUNS.txt
+.env
+*.key
+# runtime state written by change_gate / odds cache never belongs in git
+*.state.json
+state/
+cache/
+*.mp4
+clips/
